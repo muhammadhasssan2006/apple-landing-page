@@ -1,0 +1,626 @@
+*{
+    margin: 0px;
+    padding: 0px;
+  font-family: "Raleway", sans-serif;
+
+}
+
+ /* nav layout */ 
+.navbar-layout{
+    position: fixed;
+    top: 0px;
+    background-color: white;
+    width: 100%;
+    
+    z-index: 2;
+    
+    
+} 
+.li1{
+    margin-left: 100px;
+}
+
+
+li{
+    display: inline-block;
+    padding: 13px;
+    font-size: 14px;
+}
+
+/* layout-1  */
+.layout-1{
+    background-image: url(assets/bg-img.jpg);
+    background-size: cover;
+    height: 500px;
+    background-repeat: no-repeat;
+     /* position: relative;  */
+     /* background-color: white; */
+    /* top: 0px; */
+    padding: 90px;
+}
+.layout1-text1{
+  background-color: rgb(30, 157, 236);
+  width: 200px;
+  color: white;
+  padding: 25px;
+  border-radius: 40px;
+  margin: 0px auto;
+  font-size: 35px;
+  line-height: 1.2;
+}
+.layout-1-img-1{
+    width: 120px;
+    position: relative;
+    bottom: 205px;
+    left: 55%;
+    z-index: 1;
+}
+.layout-1-img-2{
+    width: 75px;
+    bottom: 130px;
+    left: 46%;
+    position: relative;
+}
+.layout1-text2-container{
+    text-align: center  ;
+}
+
+.layout1-text2{
+    margin: 0px auto;
+    position: relative;
+    bottom: 85px;
+    padding: 10px;
+    background-color:rgb(30, 157, 236);
+    font-size: 20px;
+    border-radius: 25px;
+    width: 225px;
+    
+    color: white;
+}
+
+.layout1-text3{
+       margin: 0px auto;
+    position: relative;
+    bottom: 70px;
+    padding: 19px;
+    background-color:rgb(30, 157, 236);
+    font-size: 35px;
+    border-radius: 35px;
+    width: 225px;
+    line-height: 1.1;
+    
+    color: white;
+}
+.hero-sticker{
+    width: 50px;
+    position: relative;
+    bottom: 267px;
+    left: 34%;
+}
+.button-1-container{
+
+    margin: 0px auto;
+    text-align: center;
+    position: relative;
+    bottom: 100px;
+}
+.button-1{
+    width: 100px;
+    border: 1.5px solid rgb(30, 157, 236);
+    font-size: 17px;
+    color: rgb(30, 157, 236);
+    padding: 10px;
+    border-radius: 20px;
+}
+.button-1:hover{
+    background-color: rgb(30, 157, 236);
+    color: white;
+}
+
+/* layout-2  */
+.layout-2{
+    background-image: url(assets/Macbook.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+}
+.layout-2-text1{
+    text-align: center;
+    font-size: 60px;
+}
+.layout2-para-1{
+    text-align: center;
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 20px;
+}
+.layout2-para-2{
+    text-align: center;
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.layout2-btn-1{
+    padding: 10px;
+    width: 120px;
+    background-color: rgb(22, 141, 215);
+    border: none;
+    border-radius: 20px;
+    font-size: 17px;
+    color: white;
+    margin-top: 30px;
+    margin-left: 40%;
+    
+}
+.layout2-btn-2{
+    padding: 10px;
+    width: 80px;
+    background-color:white;
+    border:1.5px solid rgb(30, 157, 236);
+    border-radius: 20px;
+    font-size: 17px;
+    color: rgb(30, 157, 236);
+    margin-left: 20px;
+}
+.layout2-btn-2:hover{
+    background-color:rgb(30, 157, 236) ;
+    color: white;
+    cursor: pointer;
+}
+.layout2-para-3{
+    background: linear-gradient(to right,#0ab2e6,#6e44ff,#ff4ecd,#ffcc00);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: bold; 
+    font-size: 25px;
+    margin-top: 260px;
+    text-align: center;
+}
+/* layout-3 start  */
+
+.layout-3{
+    background-image: url(assets//hero-phone.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    padding: 40px;
+}
+.layout-3-text1{
+    text-align: center;
+    font-size: 60px;
+}
+.layout3-para-1{
+    text-align: center;
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+}
+
+.layout3-btn-1{
+    padding: 10px;
+    width: 150px;
+    background-color: rgb(13, 145, 228);
+    border: none;
+    border-radius: 20px;
+    font-size: 17px;
+    color: white;
+    margin-top: 15px;
+    margin-left: 35%;
+    
+}
+.layout3-btn-2{
+    padding: 10px;
+    width: 150px;
+    background-color:white;
+    border:1.5px solid rgb(30, 157, 236);
+    border-radius: 20px;
+    font-size: 17px;
+    color: rgb(30, 157, 236);
+    margin-left: 20px;
+}
+.layout3-btn-2:hover{
+    background-color:rgb(30, 157, 236) ;
+    color: white;
+    cursor: pointer;
+}
+.layout3-para-3{
+    background: linear-gradient(to right,#0ab2e6,#6e44ff,#ff4ecd,#ffcc00);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: bold; 
+    font-size: 25px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+/* layout-4 start  */
+.layout-4{
+    display: flex;
+}
+.layout-4-1{
+    background-image: url(assets//ipad-pro.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+    margin: 10px;
+    background-position: center;
+    color: white;
+    height: 500px;
+    padding: 40px;
+}
+.layout-4-text1{
+    text-align: center;
+    font-size: 40px;
+}
+.layout4-para-1{
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+}
+
+.layout4-btn-1{
+    padding: 5px;
+    width: 120px;
+    background-color: rgb(13, 145, 228);
+    border: none;
+    border-radius: 20px;
+    font-size: 17px;
+    color: white;
+    margin-top: 15px;
+    margin-left: 25%;
+    
+}
+.layout4-btn-2{
+    padding: 5px;
+    width: 80px;
+    background-color:white;
+    border:1.5px solid rgb(30, 157, 236);
+    border-radius: 20px;
+    font-size: 17px;
+    color: rgb(30, 157, 236);
+    margin-left: 20px;
+}
+.layout4-btn-2:hover{
+    background-color:rgb(30, 157, 236) ;
+    color: white;
+    cursor: pointer;
+}
+.layout4-para-3{
+    background: linear-gradient(to right,#0ab2e6,#6e44ff,#ff4ecd,#ffcc00);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: bold; 
+    font-size: 15px;
+    margin-top: 20px;
+    position: relative;
+    top: 65%;
+    text-align: center;
+}
+
+/* layout-4-2  */
+.layout-4-2{
+    background-image: url(assets//chatgpt.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+    margin: 10px;
+    background-position: center;
+    height: 500px;
+    padding: 40px;
+}
+.layout-4-2-text1{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 350px;
+    color: white;
+}
+.layout4-2-para-1{
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+    color: white;
+}
+
+.layout4-2-btn-1{
+    padding: 10px;
+    width: 150px;
+    background-color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 17px;
+    color:black;
+    margin-top: 15px;
+    margin-left: 25%;
+    
+}
+.layout4-2-btn-2{
+    padding: 10px;
+    width: 120px;
+    background-color:transparent;
+    border:1.5px solid white;
+    border-radius: 20px;
+    font-size: 17px;
+    color: white;
+    margin-left: 20px;
+}
+.layout4-2-btn-2:hover{
+    background-color:white ;
+    color: black;
+    cursor: pointer;
+}
+.layout4-2-para-3{
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+/* .layout-4 end  */
+
+
+/* .layout-5 start  */
+.layout-5{
+    display: flex;
+}
+.layout-5-1{
+    background-image: url(assets//macbook-pro.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+    margin: 10px;
+    background-position: center;
+    color: white;
+    height: 500px;
+    padding: 40px;
+}
+.layout-5-text1{
+    text-align: center;
+    font-size: 40px;
+}
+.layout5-para-1{
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+}
+
+.layout5-btn-1{
+    padding: 10px;
+    width: 120px;
+    background-color: rgb(13, 145, 228);
+    border: none;
+    border-radius: 20px;
+    font-size: 17px;
+    color: white;
+    margin-top: 15px;
+    margin-left: 25%;
+    
+}
+.layout5-btn-2{
+    padding: 10px;
+    width: 80px;
+    background-color:transparent;
+    border:1.5px solid rgb(30, 157, 236);
+    border-radius: 20px;
+    font-size: 17px;
+    color: rgb(30, 157, 236);
+    margin-left: 20px;
+}
+.layout5-btn-2:hover{
+    background-color:rgb(30, 157, 236) ;
+    color: white;
+    cursor: pointer;
+}
+.layout5-para-3{
+    background: linear-gradient(to right,#0ab2e6,#6e44ff,#ff4ecd,#ffcc00);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: bold; 
+    font-size: 15px;
+    margin-top: 20px;
+    position: relative;
+    top: 65%;
+    text-align: center;
+}
+
+/* layout-5-2  */
+.layout-5-2{
+    background-image: url(assets/airpod-pro.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+    margin: 10px;
+    background-position: center;
+    height: 500px;
+    padding: 40px;
+}
+.layout-5-2-text1{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 350px;
+    color: white;
+}
+.layout5-2-para-1{
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+    color: white;
+}
+
+.layout5-2-btn-1{
+    padding: 10px;
+    width: 120px;
+    background-color: rgb(30, 157, 236);
+    border: none;
+    border-radius: 20px;
+    font-size: 17px;
+    color:white;
+    margin-top: 15px;
+    margin-left: 25%;
+    
+}
+.layout5-2-btn-2{
+    padding: 10px;
+    width: 80px;
+    background-color:transparent;
+    border:1.5px solid rgb(30, 157, 236);
+    border-radius: 20px;
+    font-size: 17px;
+    color: rgb(30, 157, 236);
+    margin-left: 20px;
+}
+.layout5-2-btn-2:hover{
+    background-color:rgb(30, 157, 236) ;
+    color: white;
+    cursor: pointer;
+}
+.layout5-2-para-3{
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+/* layout-5 end  */
+
+
+
+/* layout-6 start  */
+
+.layout-6{
+    display: flex;
+}
+.layout-6-1{
+    background-image: url(assets//iphone-tradein.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+    margin: 10px;
+    background-position: center;
+    color: black;
+    height: 500px;
+    padding: 40px;
+}
+.layout-6-text1{
+    text-align: center;
+    font-size: 40px;
+}
+.layout6-para-1{
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+}
+
+.layout6-btn-1{
+    padding: 5px;
+    width: 150px;
+    background-color: rgb(13, 145, 228);
+    border: none;
+    border-radius: 20px;
+    font-size: 17px;
+    color: white;
+    margin-top: 15px;
+    margin-left: 35%;
+    
+}
+/* .layout6-btn-2{
+    padding: 5px;
+    width: 80px;
+    background-color:white;
+    border:1.5px solid rgb(30, 157, 236);
+    border-radius: 20px;
+    font-size: 17px;
+    color: rgb(30, 157, 236);
+    margin-left: 20px;
+} */
+/* .layout6-btn-2:hover{
+    background-color:rgb(30, 157, 236) ;
+    color: white;
+    cursor: pointer;
+} */
+/* .layout6-para-3{
+    background: linear-gradient(to right,#0ab2e6,#6e44ff,#ff4ecd,#ffcc00);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: bold; 
+    font-size: 15px;
+    margin-top: 20px;
+    position: relative;
+    top: 65%;
+    text-align: center;
+} */
+
+/* layout-6-2  */
+.layout-6-2{
+    background-image: url(assets//apple-card.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+    margin: 10px;
+    background-position: center;
+    height: 500px;
+    padding: 40px;
+}
+.layout-6-2-text1{
+    text-align: center;
+    font-size: 40px;
+    /* margin-top: 350px; */
+    color: black;
+}
+.layout6-2-para-1{
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+    color: black;
+}
+
+.layout6-2-btn-1{
+    padding: 10px;
+    width: 150px;
+    background-color:  rgb(13, 145, 228);
+    border: none;
+    border-radius: 20px;
+    font-size: 17px;
+    color:white;
+    margin-top: 15px;
+    margin-left: 25%;
+    
+}
+.layout6-2-btn-2{
+    padding: 10px;
+    width: 120px;
+    background-color:transparent;
+    border:1.5px solid  rgb(13, 145, 228);
+    border-radius: 20px;
+    font-size: 17px;
+    color:  rgb(13, 145, 228);
+    margin-left: 20px;
+}
+.layout6-2-btn-2:hover{
+    background-color: rgb(13, 145, 228) ;
+    color:  rgb(13, 145, 228);
+    cursor: pointer;
+}
+.layout6-2-para-3{
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* layout-6 end  */
+.list{
+    display: inline-block;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    margin: 0px;
+}
+.list1{
+    text-align: center  
+}
+
+/* layout-8  */
