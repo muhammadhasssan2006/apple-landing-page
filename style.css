@@ -624,3 +624,79 @@ li{
 }
 
 /* layout-8  */
+.layout-8{
+
+    background-color: rgb(242, 242, 242);
+}
+
+.footer-text-layout{
+     font-size: 12px;          
+    color: #87878a;           
+    font-weight: 400;         
+    line-height: 1.5;          
+    max-width: 980px;          
+    margin: 0 auto;          
+    padding: 20px 0;  
+
+    border-bottom: 1px solid gray;
+    
+}
+
+
+
+
+
+.footer{
+    background-color:rgb(242, 242, 242); 
+    align-items: center;
+    text-align: left;
+    display: flex;
+    justify-content: space-evenly;
+color: rgb(152, 150, 150);
+font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+margin-top: 20px
+
+}
+.main{  
+    font-size: small;
+    text-align: left;
+    justify-content: space-evenly;
+    display: flex;
+    flex-direction: column;
+   }
+.main2{
+    font-size: small;
+    text-align: left;
+    justify-content: space-evenly;
+    justify-content: start left;
+    display: flex;
+    flex-direction: column;   
+}
+.main3{
+    font-size: small;
+    text-align: left;
+    justify-content: space-evenly;
+    display: flex;
+    flex-direction: column;
+}
+.main4{
+    font-size: small;
+    text-align: left;
+    justify-content: space-evenly;
+    display: flex;
+    flex-direction: column; 
+}
+.main5{
+    font-size: small;
+    text-align: left;
+    justify-content: space-evenly;
+    display: flex;
+    flex-direction: column; 
+} 
+.footertext{
+    color: black;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    text-align: left;
+}
